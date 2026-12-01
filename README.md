@@ -1,5 +1,17 @@
-# نماذج مواقع جاهزة — demo-premium
+# Premium Business Templates
 
-خمسة نماذج مواقع (جيم، صالون، حلواني، مكتب محاسبة، سفريات) جاهزة للتخصيص.
+Five ready-made website templates for small businesses, each in its own style:
 
-الروابط: index.html
+- Gym
+- Beauty salon
+- Sweets shop
+- Accounting office
+- Travel agency
+
+**Live:** https://studywithremoon.github.io/demo-premium/
+
+Built to be rebranded fast for real clients.
+
+## Tech
+
+HTML · CSS · JavaScript · Hosted free on GitHub Pages
