@@ -202,7 +202,7 @@ footer .cr{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-to
         <div><label for="nm">الاسم</label><input id="nm" required placeholder="اسمك"></div>
         <div><label for="ph">الموبايل</label><input id="ph" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
       </div>
-      <div class="total"><span>السعر التقديري</span><b id="tot">0 جنيه</b></div>
+      <div class="total"><span>السعر التقديري</span><b id="tot">—</b></div>
       <button class="btn btn-rose" type="submit">تأكيد الحجز على واتساب</button>
       <p class="note">الحجز مبدئي لحد ما نأكده على واتساب. مفيش دفع على الموقع.</p>
     </form>
@@ -213,7 +213,7 @@ footer .cr{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-to
   <div class="wrap">
     <span class="eyebrow">Gallery</span>
     <h2>من شغلنا</h2>
-    <p class="sub" style="margin-bottom:26px">شغل حقيقي من داخل الصالون.</p>
+    <p class="sub" style="margin-bottom:26px">صور توضيحية من مكتبة عامة — بتتغيّر لصور شغلك.</p>
     <div class="gal">
       <a href="#"><img src="https://images.unsplash.com/photo-1634449571017-5fecfd26ad76?auto=format&fit=crop&w=700&q=70" alt="تصفيف شعر" loading="lazy"></a>
       <a href="#"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=700&q=70" alt="مانيكير" loading="lazy"></a>
@@ -315,7 +315,7 @@ function draw(){
   upd();
 }
 function price(){var v=sel.value.split('|');return parseInt(v[1]||0,10)}
-function upd(){document.getElementById('tot').textContent=price()+' جنيه'}
+function upd(){var v=price();document.getElementById('tot').textContent=v?v+' جنيه':'—'}
 
 // time slots
 var SL=['١١:٠٠ ص','١٢:٠٠ م','١:٠٠ م','٢:٠٠ م','٤:٠٠ م','٥:٠٠ م','٦:٠٠ م','٧:٠٠ م','٨:٠٠ م'];

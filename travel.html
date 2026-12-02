@@ -224,7 +224,7 @@ footer .cr{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-to
           <div><label for="nm">الاسم</label><input id="nm" required placeholder="اسمك"></div>
           <div><label for="ph">الموبايل</label><input id="ph" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
         </div>
-        <div class="total"><span>الإجمالي التقديري</span><b id="tot">0 جنيه</b></div>
+        <div class="total"><span>الإجمالي التقديري</span><b id="tot">—</b></div>
         <button class="btn btn-sun" type="submit">ابعت طلب الحجز</button>
       </form>
     </div>
@@ -374,7 +374,7 @@ T.forEach(function(t){var o=document.createElement('option');o.value=t.id;o.text
 function calcTotal(){
   var t=T.filter(function(x){return x.id===sel.value})[0];
   var pax=parseInt(document.getElementById('pax').value||1,10);if(!pax||pax<1)pax=1;
-  document.getElementById('tot').textContent=(t.p*pax).toLocaleString('en-US')+' جنيه';
+  document.getElementById('tot').textContent=(t.p*pax)?(t.p*pax).toLocaleString('en-US')+' جنيه':'—';
 }
 sel.addEventListener('change',calcTotal);
 document.getElementById('pax').addEventListener('input',calcTotal);
